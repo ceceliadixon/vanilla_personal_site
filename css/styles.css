@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Metrophobic&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+li, a, button {
+    font-family: "IBM Plex Sans", sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    color: #1E1E1E;
+    text-decoration: none;
+    letter-spacing:0.15em;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 3%;
+    background-color: #FBE7CD;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 10;
+}
+
+.nav_links {
+    list-style: none;
+    display: flex;
+    gap: 100px;
+}
+
+.nav_links li {
+    display: inline-block;
+}
+
+.nav_links li a {
+    transition: all 0.3s ease 0s;
+}
+
+.nav_links li a:hover {
+    color: #5788C0;
+}
+
+header .logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    cursor: pointer;
+}
+
+.cta {
+    margin-left: auto;
+}
+
+button {
+    padding: 9px 25px;
+    background-color: #FBE7CD;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease 0s;
+}
+
+button:hover {
+    background-color: #5788C0;
+}
+
+body {
+    margin: 0;
+    background-color: #5788C0;
+}
+
+.main_container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    position: relative;
+    padding-top: 60px; /* adjust to account for navbar */
+}
+
+.main_content {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto auto;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+    position: relative;
+}
+
+.main_content img {
+    max-width: 100%;
+    height: auto;
+}
+
+.main_content .cord_cutout {
+    position: absolute;
+    left: 0%;
+    top: -25%; 
+    width: 50%;
+    max-width: 600px;
+    z-index: -1; /* position cord behind the navbar */
+    transition: transform 0.3s ease;
+}
+
+.main_content .cord_cutout:hover {
+    transform: rotate(10deg) translate(10px, 10px);
+}
+
+.main_content .cream_logo {
+    grid-column: 2 / 3;
+    justify-self: center;
+}
+
+.h2_container {
+    grid-column: 1 / 4;
+    display: flex;
+    justify-content: space-around;
+    width: 0%;
+    padding-top: 50px;
+}
+
+h2 .h2_container {
+    flex: 1;
+    text-align: right;
+    margin: 0 10px;
+}
+
+h2 {
+    font-family: "Metrophobic", sans-serif;
+    font-weight: 400;
+    font-size: 32px;
+    color: #FBE7CD;
+    text-decoration: none;
+    -webkit-text-stroke: 1px #FBE7CD;
+    letter-spacing:0.1em;
+}
+
+@media (max-width:1250px) {
+    .main_content .cord_cutout, header .logo {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .main_content .cream_logo {
+        grid-column: 1 / 4;
+        justify-self: center;
+        max-width: 400px;
+    }
+}
+
+@media (max-width: 768px) {
+    h2 {
+        display: none;
+    }
+}
