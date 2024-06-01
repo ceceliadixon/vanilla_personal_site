@@ -6,7 +6,7 @@
 
 # Screenshots
 
-<img src="./media/engines.jpg"/>
+<img src="./screenshots/Screenshot 2024-05-31 at 11.01.40 PM.png"/>
 
 For this portion of the assignment, you are going to review some source code to understand the structure of a game engine. 
 
