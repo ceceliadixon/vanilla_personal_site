@@ -1,9 +1,0 @@
-{
-    "name": "PersonalWebsite-CeceliaDixon",
-    "scripts": {
-        "start":"http-server"
-    },
-    "dependencies": {
-        "http-server": "*"
-    }
-}
